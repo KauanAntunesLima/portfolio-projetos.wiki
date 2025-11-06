@@ -16,7 +16,7 @@ A criação do portfólio digital para o Kauan Antunes é de extrema importânci
 
 ## Descrição do Projeto e principais requisitos
 
-* Criação de um site para o portfólio do Kaua.
+* Criação de um site para o portfólio do Kauan.
 * Seções principais: Home, Sobre Mim, Experiência e Habilidades, Projetos e Contato.
 * Tecnologias a serem utilizadas: HTML, CSS.
 
